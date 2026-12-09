@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Familjen Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Instrument Sans", "Noto Sans Devanagari", ui-sans-serif, system-ui, sans-serif;
+  --color-paper: #f6f7f9;
+  --color-ink: #000000;
+  --color-graphite: #5b616e;
+  --color-rule: #dfe2e8;
+  --color-ultra: #2f3cff;
+  --color-flag: #d93a3f;
+  --color-pass: #0f8f78;
+  --color-a-demo: #2f3cff;
+  --color-a-problem: #ff8a3d;
+  --color-a-ritual: #12a594;
+  --color-a-social: #c04bd6;
+  --color-a-outcome: #23262d;
+}
+
+html { background: var(--color-paper); color: var(--color-ink); }
+body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.02em; }
+::selection { background: var(--color-ultra); color: white; }
+:focus-visible { outline: 2px solid var(--color-ultra); outline-offset: 3px; border-radius: 6px; }
+
+.seg { transition: width 700ms cubic-bezier(.2,.8,.2,1); }
+@media (prefers-reduced-motion: reduce) { .seg { transition: none; } }
+
+.btn { display: inline-flex; align-items: center; gap: .5rem; border-radius: 999px; padding: .65rem 1.15rem; font-weight: 600; font-size: .95rem; }
+.btn-ink { background: #000; color: #fff; }
+.btn-ink:hover { background: var(--color-ultra); }
+.btn-line { border: 1.5px solid #000; }
+.btn-line:hover { background: #000; color: #fff; }
+.btn:disabled { opacity: .35; pointer-events: none; }
+
+:root {
+  --color-a-demo: #2f3cff;
+  --color-a-problem: #ff8a3d;
+  --color-a-ritual: #12a594;
+  --color-a-social: #c04bd6;
+  --color-a-outcome: #23262d;
+}
